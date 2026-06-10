@@ -92,7 +92,7 @@ cards.forEach(card => {
 });
 
 const typingElement = document.querySelector('.info-home h3'); 
-const words = ["Web Developer", "IELTS Consultant", "Marketing Specialist", "Communication Expert"];
+const words = ["Software Developer", "MERN Stack Developer", "DSA Enthusiast", "Web Developer"];
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;

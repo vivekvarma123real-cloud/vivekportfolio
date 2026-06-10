@@ -3,7 +3,7 @@ const nodemailer = require("nodemailer");
 async function sendContactEmail({ name, email, message }) {
   const gmailUser = process.env.GMAIL_USER;
   const gmailPass = process.env.GMAIL_APP_PASSWORD;
-  const ownerEmail = process.env.OWNER_EMAIL || "tarparariya@gmail.com";
+  const ownerEmail = process.env.OWNER_EMAIL || "vivekvarma123real@gmail.com";
 
   if (!gmailUser || !gmailPass) {
     return { sent: false, reason: "Email not configured" };
